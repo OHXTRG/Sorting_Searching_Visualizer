@@ -72,11 +72,6 @@ function visualize(){
 }
 
 
-// function play(){       // play function on button onclick 
-//     bubbleSort(array);
-//     showbars();
-// }
-
 
 
                         // function for calling bubble sort

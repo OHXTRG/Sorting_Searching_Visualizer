@@ -1,0 +1,40 @@
+@import "tailwindcss";
+/* globals.css */
+
+:root {
+  /* COLORS */
+  --header-bg: rgba(255, 255, 255, 0.05);
+  --header-border: rgba(255, 255, 255, 0.08);
+
+  --item-text: #d1d5db;
+  --item-hover-text: #ffffff;
+
+  --item-hover-bg: rgba(255, 255, 255, 0.08);
+  --item-border: rgba(255, 255, 255, 0.05);
+
+  /* FONT SIZES */
+  --text-desktop: 18px;
+  --text-mobile: 14px;
+
+  /* SPACING */
+  --item-padding-x: 20px;
+  --item-padding-y: 16px;
+
+  /* ICON SIZE */
+  --icon-size: 20px;
+
+  /* RADIUS */
+  --header-radius: 20px;
+}
+
+
+
+body{
+  margin:0;
+  padding:0;
+}
+
+#root{
+  width:100vw;
+  height:100vh;
+}
